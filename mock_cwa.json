@@ -9,7 +9,7 @@
         "Longitude": 121.5654,
         "RainfallElement": {
           "Now": {
-            "Precipitation": 2.5
+            "Precipitation": 0.5
           }
         }
       },
@@ -20,7 +20,7 @@
         "Longitude": 121.5319,
         "RainfallElement": {
           "Now": {
-            "Precipitation": 10.0
+            "Precipitation": 1.5
           }
         }
       },
@@ -31,7 +31,7 @@
         "Longitude": 121.5486,
         "RainfallElement": {
           "Now": {
-            "Precipitation": 0.5
+            "Precipitation": 0.2
           }
         }
       }
@@ -39,11 +39,19 @@
   },
   "simulation": {
     "continuous_heavy": {
-      "initialExtraMm": 2.0,
+      "initialExtraMm": 1,
+      "growthPerStepMm": 0.25,
+      "maxExtraMm": 7,
+      "jitterMm": 0.5,
+      "description": "連續豪雨模擬，非真實觀測。"
+    },
+    "extreme": {
+      "initialExtraMm": 2,
       "growthPerStepMm": 0.45,
-      "maxExtraMm": 15.0,
+      "maxExtraMm": 15,
       "jitterMm": 0.7,
-      "description": "連續豪雨模擬：每次更新代表10分鐘，雨量逐步增加；非真實觀測。"
+      "stationBExtraMm": 8.5,
+      "description": "極端雨量警示壓力測試。"
     }
   }
 }
