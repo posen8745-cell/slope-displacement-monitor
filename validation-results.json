@@ -1,0 +1,98 @@
+{
+  "rain_event": {
+    "key": "rain_event",
+    "title": "豪雨期間發生位移異常",
+    "eventTime": 40650000,
+    "rainTotal": 239.6,
+    "rows": [
+      {
+        "mode": "固定 60 分鐘",
+        "samples": 24,
+        "firstAlertAt": 43200000,
+        "delayMinutes": 42.5,
+        "level": 0,
+        "alert": true
+      },
+      {
+        "mode": "雨量觸發智慧監測",
+        "samples": 840,
+        "firstAlertAt": 40680000,
+        "delayMinutes": 0.5,
+        "level": 3,
+        "alert": true
+      }
+    ]
+  },
+  "dry_event": {
+    "key": "dry_event",
+    "title": "無雨但發生位移異常",
+    "eventTime": 40650000,
+    "rainTotal": 0,
+    "rows": [
+      {
+        "mode": "固定 60 分鐘",
+        "samples": 24,
+        "firstAlertAt": 43200000,
+        "delayMinutes": 42.5,
+        "level": 0,
+        "alert": true
+      },
+      {
+        "mode": "雨量觸發智慧監測",
+        "samples": 732,
+        "firstAlertAt": 43200000,
+        "delayMinutes": 42.5,
+        "level": 3,
+        "alert": true
+      }
+    ]
+  },
+  "rain_no_event": {
+    "key": "rain_no_event",
+    "title": "豪雨但沒有位移異常",
+    "eventTime": null,
+    "rainTotal": 239.6,
+    "rows": [
+      {
+        "mode": "固定 60 分鐘",
+        "samples": 24,
+        "firstAlertAt": null,
+        "delayMinutes": null,
+        "level": 0,
+        "alert": false
+      },
+      {
+        "mode": "雨量觸發智慧監測",
+        "samples": 840,
+        "firstAlertAt": null,
+        "delayMinutes": null,
+        "level": 3,
+        "alert": false
+      }
+    ]
+  },
+  "dry_no_event": {
+    "key": "dry_no_event",
+    "title": "無雨且沒有位移異常",
+    "eventTime": null,
+    "rainTotal": 0,
+    "rows": [
+      {
+        "mode": "固定 60 分鐘",
+        "samples": 24,
+        "firstAlertAt": null,
+        "delayMinutes": null,
+        "level": 0,
+        "alert": false
+      },
+      {
+        "mode": "雨量觸發智慧監測",
+        "samples": 24,
+        "firstAlertAt": null,
+        "delayMinutes": null,
+        "level": 0,
+        "alert": false
+      }
+    ]
+  }
+}
