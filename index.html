@@ -4,7 +4,7 @@
 <style>
 :root{--bg:#0b1220;--card:#121a2b;--text:#e6eefc;--muted:#a9b7d3;--line:#26314a;--blue:#2a66ff;--red:#ff4d4f;--orange:#ffb020;--yellow:#facc15;--green:#22c55e}*{box-sizing:border-box}body{margin:0;background:linear-gradient(#0b1220,#070c16);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}header{max-width:1100px;margin:auto;padding:20px 16px 8px}h1{font-size:21px;margin:0 0 8px}.small,.intro{font-size:13px;line-height:1.65;color:var(--muted)}main{max-width:1100px;margin:auto;padding:12px 16px 28px;display:grid;grid-template-columns:390px minmax(0,1fr);gap:14px}@media(max-width:980px){main{grid-template-columns:1fr}}.card{min-width:0;background:rgba(18,26,43,.94);border:1px solid var(--line);border-radius:14px;padding:14px}.row{display:flex;align-items:center;gap:9px}.row>*{flex:1;min-width:0}.grid2,.grid3{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}label{display:block;font-size:13px;color:var(--muted);margin:12px 0 5px}input,select,button{font:inherit}input:not([type=checkbox]),select{width:100%;background:#0c1324;border:1px solid #2b395a;border-radius:9px;color:var(--text);padding:9px;font-size:14px}button{background:var(--blue);border:0;border-radius:9px;color:white;padding:10px 8px;font-weight:800;cursor:pointer}button.secondary{background:#293856}button.danger{background:var(--red)}button:disabled{opacity:.5;cursor:not-allowed}.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid #2b395a;border-radius:30px;background:#0c1324;font-size:13px;color:var(--muted)}.dot{width:10px;height:10px;display:inline-block;border-radius:50%;background:var(--green);flex:none}.hr{height:1px;background:var(--line);margin:13px 0}.switch{border:1px solid var(--line);border-radius:12px;padding:11px;display:flex;align-items:center;gap:9px}.switch input{width:auto}.kpi{padding:12px;border:1px solid var(--line);border-radius:11px;background:#0c1324}.kpi .t{font-size:12px;color:var(--muted)}.kpi .v{font-size:21px;font-weight:900;margin-top:5px}.mono{font-family:ui-monospace,monospace}.progress{height:6px;background:#24314c;border-radius:10px;margin-top:10px;overflow:hidden}.progress>div{width:0;background:#60a5fa;height:100%}.logbox{max-height:160px;overflow:auto;background:#0c1324;border:1px solid var(--line);border-radius:10px;padding:8px;margin-top:10px}.logline{padding:4px 0;border-bottom:1px solid #1e2a43;font-size:12px;color:var(--muted)}canvas{width:100%;height:260px;border:1px solid var(--line);background:#0c1324;border-radius:10px}table{width:100%;border-collapse:collapse}th,td{font-size:12px;text-align:left;padding:8px 4px;border-bottom:1px solid var(--line)}th{color:var(--muted)}.right{text-align:right}.tablewrap{overflow:auto}.banner{display:none;margin:12px 0;padding:14px;border:2px solid;border-radius:12px;line-height:1.6;font-weight:750}.banner[data-level="1"]{display:block;border-color:var(--yellow);background:#45380c}.banner[data-level="2"]{display:block;border-color:var(--orange);background:#4c2d0b}.banner[data-level="3"]{display:block;border-color:var(--red);background:#521d26;animation:pulse 1.6s infinite}@keyframes pulse{50%{box-shadow:0 0 0 5px #ff4d4f35}}.overlay[hidden]{display:none}.overlay{position:fixed;inset:0;background:#000b;z-index:999;display:flex;align-items:center;justify-content:center;padding:16px}.dialog{max-width:460px;width:100%;text-align:center;background:#152034;border:3px solid var(--red);border-radius:18px;padding:24px;box-shadow:0 18px 65px #0009}.dialog[data-level="1"]{border-color:var(--yellow)}.dialog[data-level="2"]{border-color:var(--orange)}.dialog h2{font-size:25px;margin:0 0 12px}.dialog p{line-height:1.7}.dialog button{width:65%;margin-top:10px}.pulseDot{animation:pulseDot 1.2s infinite}@keyframes pulseDot{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.banner,.pulseDot{animation:none}}
 </style></head><body>
-<header><h1>雨量觸發式順向坡智慧位移監測模擬系統</h1><div class="small">版本：警示頻率顯示 v3</div><div class="intro">我平常常去基隆潮境公園浮潛和游泳。有一次去完潮境公園，沒隔幾天，就在新聞上看到附近橋邊停車場旁發生邊坡坍塌。想到自己前幾天才去過那裡，便開始思考，能不能利用雨量與位移資料來加強坡地監測。<br>平時低頻量測位移，雨量升高時提高量測頻率；即使雨量不大，位移異常也會獨立提醒。<br>原本想串接中央氣象署即時雨量 API，但因需申請 API 金鑰，現階段先使用模擬資料。<br>目前雨量及位移均為虛擬資料，沒有接上實際儀器；不得用於坡地安全判斷。</div><p class="small">製作方式：想法與功能需求由我提出，網頁程式由 AI 依需求完成。我透過查看畫面、回饋修改，逐步理解模擬的做法。</p></header>
+<header><h1>雨量觸發式順向坡智慧位移監測模擬系統</h1><div class="small">AI 應用專題成果｜虛擬資料與監測模式比較</div><div class="intro">這是我原先為 AI 高中微課程後續甄選發想的作品；計畫未續辦後，我仍繼續完成模擬。<br>我平常常去基隆潮境公園浮潛和游泳。有一次去完潮境公園，沒隔幾天，就在新聞上看到附近橋邊停車場旁發生邊坡坍塌。想到自己前幾天才去過那裡，便開始思考，能不能利用雨量與位移資料來加強坡地監測。<br>平時低頻量測位移，雨量升高時提高量測頻率；即使雨量不大，位移異常也會獨立提醒。<br>原本想串接中央氣象署即時雨量 API，但因需申請 API 金鑰，現階段先使用模擬資料。<br>目前雨量及位移均為虛擬資料，沒有接上實際儀器；不得用於坡地安全判斷。</div><p class="small">製作方式：想法與功能需求由我提出，網頁程式由 AI 依需求完成。我透過查看畫面、回饋修改，逐步理解模擬的做法。</p></header>
 <main><section class="card">
 <div class="row"><div class="pill"><span class="dot" id="sysDot"></span><span id="sysText">尚未開始</span></div><div class="pill">紀錄存於本機</div></div>
 <label>參考位置（用來找最近的模擬站）</label><div class="grid2"><input id="siteLat" type="number" step="0.000001" placeholder="緯度，例如 25.03"><input id="siteLon" type="number" step="0.000001" placeholder="經度，例如 121.5"></div>
@@ -12,18 +12,19 @@
 <label for="scenarioSelect">降雨模擬情境</label><select id="scenarioSelect"><option value="dry">雨停／無雨</option><option value="normal">一般降雨</option><option value="continuous_heavy" selected>連續豪雨</option><option value="extreme">極端豪雨（壓力測試）</option></select><div class="small" id="scenarioDesc">雨勢逐步增強；數字都是模擬的。</div>
 <label for="pollSec">畫面多久更新一次（一次代表 10 分鐘）</label><select id="pollSec"><option value="10" selected>每 10 秒（快速看變化）</option><option value="60">每 60 秒</option><option value="300">每 5 分鐘</option><option value="600">每 10 分鐘</option></select>
 <label>自訂模擬門檻（24 小時累積雨量，mm；非官方標準）</label><div class="grid3"><div><div class="small">黃色 ≥</div><input id="thY" type="number" value="80"></div><div><div class="small">橘色 ≥</div><input id="thO" type="number" value="150"></div><div><div class="small">紅色 ≥</div><input id="thR" type="number" value="200"></div></div>
-<label>虛擬位移情境（目前選取站點）</label><button id="injectMove" class="secondary" style="width:100%">模擬位移異常（不依賴雨量）</button><p class="small">開始後可按此鍵，模擬位移突然增加 6 mm。所有數值僅供教學。</p><label>提示設定</label><div class="switch"><input id="enableBeep" type="checkbox" checked><span class="small">提示升級時發出聲音（需先點按鈕啟用）</span></div><div class="hr"></div><div class="row"><button id="btnStart">開始模擬</button><button class="secondary" id="btnStop" disabled>停止</button><button class="danger" id="btnClear">重新開始／清除紀錄</button></div><p class="small">每次更新都會替所有模擬站新增一筆紀錄。選「每 10 秒」能快速測試警示。</p></section>
+<label>虛擬位移情境（目前選取站點）</label><button id="injectMove" class="secondary" style="width:100%">模擬位移異常（不依賴雨量）</button><p class="small">開始後可按此鍵，安排下一模擬分鐘發生 6 mm 位移；感測器依原訂時間取樣，不會強制提前量測。所有數值僅供教學。</p><label>提示設定</label><div class="switch"><input id="enableBeep" type="checkbox" checked><span class="small">提示升級時發出聲音（需先點按鈕啟用）</span></div><div class="hr"></div><div class="row"><button id="btnStart">開始模擬</button><button class="secondary" id="btnStop" disabled>停止</button><button class="danger" id="btnClear">重新開始／清除紀錄</button></div><p class="small">每次更新都會替所有模擬站新增一筆紀錄。選「每 10 秒」能快速測試警示。</p></section>
 <section class="card"><div class="row"><div class="pill"><span class="dot" id="riskDot"></span><span id="riskText">—</span></div><div class="pill">雨量累積 → 門檻提醒</div></div>
 <div id="riskBanner" class="banner" data-level="0" role="status" aria-live="polite"></div><button id="reviewAlert" class="secondary" style="width:100%;margin-bottom:8px" hidden>再次查看目前雨量警示與偵測頻率</button>
 <div class="small" style="margin-top:9px">目前的模擬站：<span class="mono" id="curStation">—</span><br>模擬經過時間：<span class="mono" id="lastTs">—</span><br>最近實際更新時間：<span class="mono" id="realTs">—</span></div>
 <div class="row" style="margin-top:10px"><div class="pill"><span class="dot" id="hbDot"></span><span id="hbText">待命</span></div><div class="pill mono">下次更新倒數：<span id="countdown">—</span></div></div><div class="progress"><div id="progBar"></div></div><div class="logbox" id="logBox"></div><div class="hr"></div>
 <div class="grid3"><div class="kpi"><div class="t">這次 10 分鐘雨量</div><div class="v"><span id="k10">—</span> mm</div></div><div class="kpi"><div class="t">近 24 小時累積</div><div class="v"><span id="k24">—</span> mm</div></div><div class="kpi"><div class="t">近 72 小時累積</div><div class="v"><span id="k72">—</span> mm</div></div></div><div class="hr"></div>
-<section style="border:1px solid #42658d;border-radius:12px;padding:12px;margin-bottom:12px"><h2 style="font-size:18px;margin:0 0 8px">虛擬順向坡位移感測器</h2><p class="small">雨量分級 → 調整量測頻率 → 位移判斷。雨量高不等於坡地已移動。</p><div class="grid2"><div class="kpi"><div class="t">監測模式／量測間隔</div><div id="moveMode" class="v" style="font-size:16px">—</div></div><div class="kpi"><div class="t">累積位移（mm）</div><div id="moveTotal" class="v">—</div></div><div class="kpi"><div class="t">最近量測速度（mm/h）</div><div id="moveSpeed" class="v">—</div></div><div class="kpi"><div class="t">量測次數／最近量測</div><div id="moveCount" class="v" style="font-size:15px">—</div></div></div><div id="moveAlert" class="banner" data-level="0" role="status"></div><p id="moveReason" class="small"></p><canvas id="moveChart" width="1000" height="260" style="height:200px"></canvas><p class="small">曲線為虛擬感測器實際取樣點；每次畫面更新推進 10 分鐘，期間可產生多筆位移量測。示範門檻：累積 5 mm 或速度 2 mm/h；非工程標準。雨量降級後保留加強監測至少 6 模擬小時。</p></section><p class="small">每次更新代表模擬 10 分鐘；紀錄還沒滿 24 或 72 小時時，只顯示已有的累積量。</p><div class="small">各站每次的雨量變化（近 24 小時）</div><canvas id="chart" width="1200" height="300"></canvas><div class="hr"></div>
-<div class="small">各站雨量比較</div><div class="tablewrap"><table><thead><tr><th>站點編號</th><th>站名</th><th class="right">10 分鐘</th><th class="right">24 小時</th><th class="right">距黃色門檻</th></tr></thead><tbody id="cmpBody"></tbody></table></div><div class="hr"></div><div class="small">這個站最近 12 次的紀錄（最新在上）</div><div class="tablewrap"><table><thead><tr><th>時間</th><th class="right">10 分鐘</th></tr></thead><tbody id="tbody"></tbody></table></div></section></main>
+<section style="border:1px solid #42658d;border-radius:12px;padding:12px;margin-bottom:12px"><h2 style="font-size:18px;margin:0 0 8px">虛擬順向坡位移感測器</h2><p class="small">雨量分級 → 調整量測頻率 → 位移判斷。雨量高不等於坡地已移動。</p><div class="grid2"><div class="kpi"><div class="t">監測模式／量測間隔</div><div id="moveMode" class="v" style="font-size:16px">—</div></div><div class="kpi"><div class="t">相對初始基準的量測位移（mm）</div><div id="moveTotal" class="v">—</div></div><div class="kpi"><div class="t">最近量測速度（mm/h）</div><div id="moveSpeed" class="v">—</div></div><div class="kpi"><div class="t">量測次數／最近量測</div><div id="moveCount" class="v" style="font-size:15px">—</div></div></div><div id="moveAlert" class="banner" data-level="0" role="status"></div><p id="moveReason" class="small"></p><canvas id="moveChart" width="1000" height="260" style="height:200px"></canvas><p class="small">曲線為虛擬感測器實際取樣點；每次畫面更新推進 10 分鐘，期間可產生多筆位移量測。示範門檻：位移量 5 mm 或量測速度 2 mm/h，非工程標準。量測誤差不累加為真實位移；雨量警示降級後保留加強監測至少 6 模擬小時。</p></section><p class="small">每次更新代表模擬 10 分鐘；紀錄還沒滿 24 或 72 小時時，只顯示已有的累積量。</p><div class="small">各站每次的雨量變化（近 24 小時）</div><canvas id="chart" width="1200" height="300"></canvas><div class="hr"></div>
+<div class="small">各站雨量比較</div><div class="tablewrap"><table><thead><tr><th>站點編號</th><th>站名</th><th class="right">10 分鐘</th><th class="right">24 小時</th><th class="right">距黃色門檻</th></tr></thead><tbody id="cmpBody"></tbody></table></div><div class="hr"></div><div class="small">這個站最近 12 次的紀錄（最新在上）</div><div class="tablewrap"><table><thead><tr><th>時間</th><th class="right">10 分鐘</th></tr></thead><tbody id="tbody"></tbody></table></div></section>
+<section class="card" style="grid-column:1/-1" aria-labelledby="compareTitle"><h2 id="compareTitle" style="margin:0 0 8px;font-size:20px">固定頻率 vs. 雨量觸發智慧監測</h2><p class="small">以同一組 24 小時模擬雨量、相同異常發生時間及相同時間點的量測誤差，比較固定每 60 分鐘與原本智慧監測規則。實驗固定採預設門檻 80／150／200 mm、亂數種子 8745，不影響上方即時模擬紀錄。</p><div class="grid2"><div><label for="compareScenario">比較情境</label><select id="compareScenario"><option value="rain_event" selected>豪雨期間發生位移異常</option><option value="dry_event">無雨但發生位移異常</option><option value="rain_no_event">豪雨但沒有位移異常</option><option value="dry_no_event">無雨且沒有位移異常</option></select></div><div style="align-self:end"><button id="runComparison" style="width:100%">執行 24 小時比較</button></div></div><p class="small" id="compareConditions"></p><div class="tablewrap"><table><thead><tr><th>監測模式</th><th class="right">量測次數</th><th class="right">首次警示時間</th><th class="right">偵測延遲</th></tr></thead><tbody id="comparisonBody"></tbody></table></div><p id="comparisonSummary" class="small" role="status" aria-live="polite"></p><button id="downloadComparison" class="secondary">下載本次比較 CSV</button><p class="small">參考：若整天固定每分鐘量測，24 小時將取樣 1,440 次。智慧監測可在平時降低量測頻率，但雨量、位移門檻及異常事件均為教學假設，不能視為真實防災效果。沒有警示不代表實際坡地安全。</p></section></main>
 <div id="alertOverlay" class="overlay" hidden><div class="dialog" id="alertDialog" role="alertdialog" aria-modal="true" aria-labelledby="alertHeading" aria-describedby="alertDetails alertMonitor"><h2 id="alertHeading">雨量提醒</h2><p id="alertDetails"></p><div id="alertMonitor" style="background:#0c1324;border:1px solid #42658d;border-radius:10px;padding:12px;margin:12px 0"><div class="small">虛擬位移感測器量測間隔</div><div id="alertInterval" style="font-size:26px;font-weight:900;margin:5px 0"></div><div id="alertFrequency" class="small"></div></div><p class="small">這是模擬展示，不是真實坡地災害警報。</p><button id="btnAcknowledge">我知道了</button></div></div>
 <script>
 const $=id=>document.getElementById(id),LS_CFG='monitor_cfg_v2',LS_HIST='monitor_hist_v3_sim10min';
-let stations=[],histMap={},timer=null,countdownTimer=null,nextTickAt=null,activePollMs=600000,simulationTime=Date.now(),simulationOrigin=simulationTime,lastRealUpdate=null,previousLevels={},scenarioSteps=0,scenarioConfig={},lastRiskText=null,lastAlertKey=null,lastFocus=null;
+let stations=[],histMap={},timer=null,countdownTimer=null,nextTickAt=null,activePollMs=600000,simulationTime=Date.now(),simulationOrigin=simulationTime,lastRealUpdate=null,previousLevels={},scenarioSteps=0,scenarioConfig={},rainRngState=8745,lastRiskText=null,lastAlertKey=null,lastFocus=null;
 const fmt=(n,d=1)=>Number.isFinite(n)?Number(n).toFixed(d):'—',esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const load=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
 function store(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch{log('本機儲存空間不足或不可用')}}
@@ -49,60 +50,180 @@ function renderSelected(notify=false){let id=$('stationSelect').value,pts=histMa
 function renderCompare(){let y=thresholdsValid(false)?Number($('thY').value):NaN;$('cmpBody').innerHTML=stations.map(s=>{let id=stationId(s),pts=histMap[id]||[];return{id,name:stationName(s),p10:pts.at(-1)?.p10??NaN,r24:pts.length?sum(pts,86400000):NaN}}).sort((a,b)=>b.r24-a.r24).map(s=>`<tr><td class="mono">${esc(s.id)}</td><td>${esc(s.name)}</td><td class="right">${fmt(s.p10)}</td><td class="right">${fmt(s.r24)}</td><td class="right">${fmt(Math.max(0,y-s.r24))} mm</td></tr>`).join('')}
 function drawChart(){let c=$('chart'),ctx=c.getContext('2d'),W=c.width,H=c.height;ctx.clearRect(0,0,W,H);let series=stations.map(s=>({id:stationId(s),pts:(histMap[stationId(s)]||[]).filter(p=>p.ts>simulationTime-86400000&&p.ts<=simulationTime)})),all=series.flatMap(s=>s.pts);if(new Set(all.map(p=>p.ts)).size<2){ctx.fillStyle='#a9b7d3';ctx.font='16px sans-serif';ctx.fillText('資料不足（至少需要 2 筆）',20,42);return}let minT=Math.min(...all.map(p=>p.ts)),maxT=Math.max(...all.map(p=>p.ts)),maxP=Math.max(5,...all.map(p=>p.p10)),L=58,R=W-20,T=24,B=H-32,X=t=>L+(t-minT)/((maxT-minT)||1)*(R-L),Y=p=>B-p/maxP*(B-T);ctx.font='12px sans-serif';for(let i=0;i<=4;i++){let y=B-(B-T)*i/4;ctx.strokeStyle='#273451';ctx.beginPath();ctx.moveTo(L,y);ctx.lineTo(R,y);ctx.stroke();ctx.fillStyle='#a9b7d3';ctx.fillText(fmt(maxP*i/4),6,y+4)}let colors=['#60a5fa','#22c55e','#ffb020','#ff4d4f'];series.forEach((s,i)=>{if(!s.pts.length)return;ctx.beginPath();s.pts.forEach((p,k)=>k?ctx.lineTo(X(p.ts),Y(p.p10)):ctx.moveTo(X(p.ts),Y(p.p10)));ctx.strokeStyle=colors[i%4];ctx.lineWidth=2;ctx.stroke();ctx.fillStyle=colors[i%4];ctx.fillText(s.id,L+i*96,16)});ctx.fillStyle='#a9b7d3';ctx.fillText(elapsed(minT),L,H-8);ctx.fillText(elapsed(maxT),R-150,H-8)}
 function renderAll(notify=false){syncMovementRain();renderSelected(notify);renderMovement();renderCompare();drawChart();updateTimes();if(thresholdsValid(false))for(let s of stations){let id=stationId(s);previousLevels[id]=risk(sum(histMap[id]||[],86400000)).level}}
-function simulatedRain(s){if($('scenarioSelect').value==='dry')return 0;let base=baseRain(s);let mode=$('scenarioSelect').value;if(mode==='normal')return Math.round(Math.max(0,base+Math.random()*2-.8)*10)/10;let cfg=scenarioConfig[mode]||{},initial=Number(cfg.initialExtraMm??1),growth=Number(cfg.growthPerStepMm??.25),cap=Number(cfg.maxExtraMm??7),jitter=Math.max(0,Number(cfg.jitterMm??.5));if(mode==='extreme'&&stationId(s)==='C0B120')base+=Number(cfg.stationBExtraMm??8.5);return Math.round(Math.max(0,base+Math.min(cap,Math.max(0,initial)+Math.max(0,growth)*(scenarioSteps-1))+Math.random()*jitter)*10)/10}
+function nextRandom(state){const next=(Math.imul(state>>>0,1664525)+1013904223)>>>0;return{state:next,value:next/4294967296}}
+function rainRandom(){const r=nextRandom(rainRngState);rainRngState=r.state;return r.value}
+function simulatedRain(s){if($('scenarioSelect').value==='dry')return 0;let base=baseRain(s);let mode=$('scenarioSelect').value;if(mode==='normal')return Math.round(Math.max(0,base+rainRandom()*2-.8)*10)/10;let cfg=scenarioConfig[mode]||{},initial=Number(cfg.initialExtraMm??1),growth=Number(cfg.growthPerStepMm??.25),cap=Number(cfg.maxExtraMm??7),jitter=Math.max(0,Number(cfg.jitterMm??.5));if(mode==='extreme'&&stationId(s)==='C0B120')base+=Number(cfg.stationBExtraMm??8.5);return Math.round(Math.max(0,base+Math.min(cap,Math.max(0,initial)+Math.max(0,growth)*(scenarioSteps-1))+rainRandom()*jitter)*10)/10}
 function tick(){try{simulationTime+=600000;scenarioSteps++;for(let s of stations){let id=stationId(s);histMap[id].push({ts:simulationTime,p10:simulatedRain(s)});histMap[id]=histMap[id].slice(-432)}advanceMovement();lastRealUpdate=Date.now();store(LS_HIST,histMap);saveCfg();renderAll(true);log('更新成功：所有模擬站新增一筆雨量資料');system('模擬中')}catch(e){system('錯誤：'+e.message,'var(--red)');log('錯誤：'+e.message)}}
 function updateCountdown(){if(!nextTickAt){$('countdown').textContent='—';$('progBar').style.width='0%';return}let remain=Math.max(0,nextTickAt-Date.now());$('countdown').textContent=String(Math.floor(remain/60000)).padStart(2,'0')+':'+String(Math.floor(remain%60000/1000)).padStart(2,'0');$('progBar').style.width=Math.round((1-remain/activePollMs)*100)+'%'}
-function saveCfg(){store(LS_CFG,{stationId:$('stationSelect').value,pollSec:Number($('pollSec').value),siteLat:$('siteLat').value,siteLon:$('siteLon').value,thY:$('thY').value,thO:$('thO').value,thR:$('thR').value,enableBeep:$('enableBeep').checked,scenario:$('scenarioSelect').value,scenarioSteps,simulationOrigin,lastRealUpdate})}
-function start(forceAlert=true){if(!thresholdsValid())return;if($('enableBeep').checked){try{audioCtx ||=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{})}catch{}}stop(false);activePollMs=Number($('pollSec').value)*1000;$('btnStart').disabled=true;$('btnStop').disabled=false;$('hbText').textContent='模擬中';$('hbDot').classList.add('pulseDot');log('開始模擬');if(forceAlert)previousLevels[$('stationSelect').value]=0;tick();nextTickAt=Date.now()+activePollMs;countdownTimer=setInterval(updateCountdown,250);timer=setInterval(()=>{tick();nextTickAt=Date.now()+activePollMs},activePollMs);updateCountdown();saveCfg()}
+function saveCfg(){store(LS_CFG,{stationId:$('stationSelect').value,pollSec:Number($('pollSec').value),siteLat:$('siteLat').value,siteLon:$('siteLon').value,thY:$('thY').value,thO:$('thO').value,thR:$('thR').value,enableBeep:$('enableBeep').checked,scenario:$('scenarioSelect').value,scenarioSteps,rainRngState,simulationOrigin,lastRealUpdate})}
+function scheduleUpdates(){clearInterval(timer);clearInterval(countdownTimer);activePollMs=Number($('pollSec').value)*1000;nextTickAt=Date.now()+activePollMs;countdownTimer=setInterval(updateCountdown,250);timer=setInterval(()=>{tick();nextTickAt=Date.now()+activePollMs},activePollMs);updateCountdown();}
+function start(forceAlert=true){if(!thresholdsValid())return;if($('enableBeep').checked){try{audioCtx ||=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{})}catch{}}stop(false);activePollMs=Number($('pollSec').value)*1000;$('btnStart').disabled=true;$('btnStop').disabled=false;$('hbText').textContent='模擬中';$('hbDot').classList.add('pulseDot');log('開始模擬');if(forceAlert)previousLevels[$('stationSelect').value]=0;tick();scheduleUpdates();saveCfg()}
 function stop(display=true){clearInterval(timer);clearInterval(countdownTimer);timer=countdownTimer=null;nextTickAt=null;updateCountdown();$('btnStart').disabled=false;$('btnStop').disabled=true;$('hbText').textContent='待命';$('hbDot').classList.remove('pulseDot');if(display){system('已停止','var(--orange)');log('停止模擬')}}
-function clearAll(){if(!confirm('要清除這個瀏覽器裡所有模擬站的紀錄，重新開始嗎？'))return;stop(false);histMap={};moveMap={};store(LS_MOVE,moveMap);ensureHist();localStorage.removeItem(LS_HIST);simulationTime=Date.now();simulationOrigin=simulationTime;lastRealUpdate=null;scenarioSteps=0;previousLevels={};lastRiskText=lastAlertKey=null;closeAlert();saveCfg();renderAll();system(timer?'模擬中（歷史已清除）':'已清除','var(--orange)');log('已清除紀錄')}
+function clearAll(){if(!confirm('要清除這個瀏覽器裡所有模擬站的紀錄，重新開始嗎？'))return;stop(false);histMap={};moveMap={};store(LS_MOVE,moveMap);ensureHist();localStorage.removeItem(LS_HIST);simulationTime=Date.now();simulationOrigin=simulationTime;lastRealUpdate=null;scenarioSteps=0;rainRngState=8745;previousLevels={};lastRiskText=lastAlertKey=null;initMovement();store(LS_MOVE,moveMap);closeAlert();saveCfg();renderAll();system(timer?'模擬中（歷史已清除）':'已清除','var(--orange)');log('已清除紀錄')}
 function pickMax(){if(!stations.some(st=>(histMap[stationId(st)]||[]).length)){alert('目前尚無模擬雨量，請先開始模擬');return}let s=stations.map(st=>({id:stationId(st),rain:sum(histMap[stationId(st)]||[],86400000)})).sort((a,b)=>b.rain-a.rain)[0];if(s){$('stationSelect').value=s.id;lastRiskText=null;renderAll();saveCfg();log('已選雨量最多的站：'+s.id)}}
 function pickNear(){let la=$('siteLat').value,lo=$('siteLon').value;if(!la||!lo||Math.abs(Number(la))>90||Math.abs(Number(lo))>180){alert('請先填入有效的緯度和經度');return}let toRad=x=>x*Math.PI/180;let nearest=stations.map(s=>{let a=coord(s,'lat'),b=coord(s,'lon'),lat1=toRad(Number(la)),lat2=toRad(a),dl=lat2-lat1,do_=toRad(b-Number(lo)),h=Math.sin(dl/2)**2+Math.cos(lat1)*Math.cos(lat2)*Math.sin(do_/2)**2;return{id:stationId(s),distance:6371*2*Math.asin(Math.sqrt(h))}}).filter(x=>Number.isFinite(x.distance)).sort((a,b)=>a.distance-b.distance)[0];if(!nearest){alert('沒有站點座標');return}$('stationSelect').value=nearest.id;lastRiskText=null;renderAll();saveCfg();log('最近模擬站：'+nearest.id)}
-async function init(){system('載入站點…','#60a5fa');stations=await fetchStations();histMap=load(LS_HIST,{});if(!histMap||Array.isArray(histMap)||typeof histMap!=='object')histMap={};ensureHist();let times=Object.values(histMap).flat().map(p=>p.ts).filter(Number.isFinite);simulationTime=times.length?Math.max(...times):Date.now();$('stationSelect').innerHTML=stations.map(s=>`<option value="${esc(stationId(s))}">${esc(stationId(s))} — ${esc(stationName(s))}</option>`).join('');let cfg=load(LS_CFG,{})||{};simulationOrigin=times.length?(Number.isFinite(cfg.simulationOrigin)&&cfg.simulationOrigin<=Math.min(...times)?cfg.simulationOrigin:Math.min(...times)-600000):simulationTime;lastRealUpdate=times.length&&Number.isFinite(cfg.lastRealUpdate)?cfg.lastRealUpdate:null;for(let id of ['siteLat','siteLon','thY','thO','thR'])if(cfg[id]!=null)$(id).value=cfg[id];if(cfg.pollSec&&[10,60,300,600].includes(Number(cfg.pollSec)))$('pollSec').value=cfg.pollSec;if(cfg.stationId&&stations.some(s=>stationId(s)===cfg.stationId))$('stationSelect').value=cfg.stationId;if(cfg.enableBeep!=null)$('enableBeep').checked=!!cfg.enableBeep;if(['dry','normal','continuous_heavy','extreme'].includes(cfg.scenario))$('scenarioSelect').value=cfg.scenario;scenarioSteps=Math.max(0,Number(cfg.scenarioSteps)||0);if(!thresholdsValid(false)){$('thY').value=80;$('thO').value=150;$('thR').value=200}initMovement();updateScenarioDesc();setupEvents();renderAll();system('尚未開始','#60a5fa');log('頁面已就緒')}
+async function init(){system('載入站點…','#60a5fa');stations=await fetchStations();histMap=load(LS_HIST,{});if(!histMap||Array.isArray(histMap)||typeof histMap!=='object')histMap={};ensureHist();let times=Object.values(histMap).flat().map(p=>p.ts).filter(Number.isFinite);simulationTime=times.length?Math.max(...times):Date.now();$('stationSelect').innerHTML=stations.map(s=>`<option value="${esc(stationId(s))}">${esc(stationId(s))} — ${esc(stationName(s))}</option>`).join('');let cfg=load(LS_CFG,{})||{};simulationOrigin=times.length?(Number.isFinite(cfg.simulationOrigin)&&cfg.simulationOrigin<=Math.min(...times)?cfg.simulationOrigin:Math.min(...times)-600000):simulationTime;lastRealUpdate=times.length&&Number.isFinite(cfg.lastRealUpdate)?cfg.lastRealUpdate:null;for(let id of ['siteLat','siteLon','thY','thO','thR'])if(cfg[id]!=null)$(id).value=cfg[id];if(cfg.pollSec&&[10,60,300,600].includes(Number(cfg.pollSec)))$('pollSec').value=cfg.pollSec;if(cfg.stationId&&stations.some(s=>stationId(s)===cfg.stationId))$('stationSelect').value=cfg.stationId;if(cfg.enableBeep!=null)$('enableBeep').checked=!!cfg.enableBeep;if(['dry','normal','continuous_heavy','extreme'].includes(cfg.scenario))$('scenarioSelect').value=cfg.scenario;scenarioSteps=Math.max(0,Number(cfg.scenarioSteps)||0);rainRngState=Number.isInteger(cfg.rainRngState)?cfg.rainRngState>>>0:8745;if(!thresholdsValid(false)){$('thY').value=80;$('thO').value=150;$('thR').value=200}initMovement();updateScenarioDesc();setupEvents();renderAll();renderComparison();system('尚未開始','#60a5fa');log('頁面已就緒')}
 function updateScenarioDesc(){let mode=$('scenarioSelect').value;$('scenarioDesc').textContent=mode==='dry'?'停止降雨，觀察累積雨量與延後降級。':mode==='normal'?'較低雨量，含隨機起伏；僅供模擬。':mode==='extreme'?'刻意使用極高雨量測試警示，不代表實際降雨。':'雨量逐步增加至設定上限；僅供模擬。'}
-function setupEvents(){$('reviewAlert').onclick=()=>{let pts=histMap[$('stationSelect').value]||[],r24=sum(pts,86400000),info=risk(r24);if(pts.length&&info.level)renderAlert(info,r24,true,true)};$('injectMove').onclick=injectMovement;$('btnStart').onclick=()=>start(true);$('btnStop').onclick=()=>stop();$('btnClear').onclick=clearAll;$('btnPickMax').onclick=pickMax;$('btnPickNear').onclick=pickNear;$('btnAcknowledge').onclick=closeAlert;$('alertOverlay').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeAlert()}if(e.key==='Tab'){e.preventDefault();$('btnAcknowledge').focus()}});$('stationSelect').onchange=()=>{lastRiskText=null;renderAll();saveCfg()};$('scenarioSelect').onchange=()=>{scenarioSteps=0;lastRiskText=null;updateScenarioDesc();saveCfg();log('已切換模擬情境（保留歷史紀錄）')};for(let id of ['thY','thO','thR'])$(id).onchange=()=>{if(!thresholdsValid()){renderAll();return}renderAll(true);saveCfg();log('已更新門檻')};$('pollSec').onchange=()=>{if(timer)start(false);else saveCfg()};$('enableBeep').onchange=saveCfg}
+function setupEvents(){$('reviewAlert').onclick=()=>{let pts=histMap[$('stationSelect').value]||[],r24=sum(pts,86400000),info=risk(r24);if(pts.length&&info.level)renderAlert(info,r24,true,true)};$('injectMove').onclick=injectMovement;$('btnStart').onclick=()=>start(true);$('btnStop').onclick=()=>stop();$('btnClear').onclick=clearAll;$('btnPickMax').onclick=pickMax;$('btnPickNear').onclick=pickNear;$('btnAcknowledge').onclick=closeAlert;$('alertOverlay').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeAlert()}if(e.key==='Tab'){e.preventDefault();$('btnAcknowledge').focus()}});$('stationSelect').onchange=()=>{lastRiskText=null;renderAll();saveCfg()};$('scenarioSelect').onchange=()=>{scenarioSteps=0;lastRiskText=null;updateScenarioDesc();saveCfg();log('已切換模擬情境（保留歷史紀錄）')};for(let id of ['thY','thO','thR'])$(id).onchange=()=>{if(!thresholdsValid()){stop(false);renderAll();system('門檻錯誤，已停止','var(--red)');return}renderAll(true);saveCfg();log('已更新門檻')};$('pollSec').onchange=()=>{if(timer){scheduleUpdates();log('已調整播放速度（模擬時間不變）')}saveCfg()};$('enableBeep').onchange=saveCfg;$('runComparison').onclick=renderComparison;$('compareScenario').onchange=renderComparison;$('downloadComparison').onclick=downloadComparisonCSV}
 
 const LS_MOVE='slope_virtual_displacement_v1';
 let moveMap={};
-const intervals=[60,10,5,1];
-function makeMove(t){return {total:0,last:t,next:t+3600000,level:0,hold:0,alert:false,speed:0,count:0,pts:[{ts:t,v:0}],pending:0}}
-function initMovement(){let x=load(LS_MOVE,{});moveMap=x&&typeof x==='object'&&!Array.isArray(x)?x:{};for(const s of stations){let id=stationId(s),m=moveMap[id];if(!m||!Array.isArray(m.pts)||!Number.isFinite(m.next)||m.last>simulationTime)moveMap[id]=makeMove(simulationTime)}}
-function syncMovementRain(){if(!thresholdsValid(false))return;for(const s of stations){let id=stationId(s),m=moveMap[id];if(!m)continue;let target=risk(sum(histMap[id]||[],86400000)).level;if(target>m.level){m.level=target;m.hold=simulationTime+21600000;m.next=Math.max(simulationTime+60000,m.last+intervals[m.level]*60000);}}}
-function advanceMovement(){
- const start=simulationTime-600000;
+const intervals=[60,10,5,1],MINUTE=60000,HOUR=3600000,HOLD_MS=6*HOUR,STEP_MS=10*MINUTE;
+const DISPLACEMENT_LIMIT=5,SPEED_LIMIT=2,NOISE_BOUND=.005,DEMO_SEED=8745;
+function makeMove(t){
+ return {total:0,truth:0,last:t,next:t+HOUR,level:0,hold:0,alert:false,speed:0,count:0,pts:[{ts:t,v:0}],pending:0,pendingAt:null,eventOccurredAt:null,firstAlertAt:null};
+}
+// Hash the station and relative sampling minute. Equal time points have equal noise even if the sampling schedules differ.
+function sampleNoise(key,t,origin=0){
+ let n=DEMO_SEED;
+ for(const ch of String(key))n=Math.imul(n^ch.charCodeAt(0),16777619)>>>0;
+ n=Math.imul(n^Math.round((t-origin)/MINUTE),2246822519)>>>0;
+ n=(n^(n>>>13))>>>0;n=Math.imul(n,3266489917)>>>0;n=(n^(n>>>16))>>>0;
+ return (n/4294967295*2-1)*NOISE_BOUND;
+}
+function initMovement(){
+ const x=load(LS_MOVE,{});
+ moveMap=x&&typeof x==='object'&&!Array.isArray(x)?x:{};
  for(const s of stations){
-  const id=stationId(s),m=moveMap[id]||(moveMap[id]=makeMove(start));
-  // Use previously available rain data to set the interval during this block.
-  const rain=(histMap[id]||[]).reduce((a,p)=>a+(p.ts>start-86400000&&p.ts<=start?p.p10:0),0);
-  const target=thresholdsValid(false)?risk(rain).level:m.level;
-  if(target>=m.level&&target>0)m.hold=start+21600000;
+  const id=stationId(s);let m=moveMap[id];
+  if(!m||!Array.isArray(m.pts)||!Number.isFinite(m.next)||!Number.isFinite(m.last)||m.last>simulationTime){moveMap[id]=makeMove(simulationTime);continue}
+  // Preserve previous records. The current accumulated value becomes the baseline of the revised model.
+  if(!Number.isFinite(m.truth))m.truth=Math.max(0,Number(m.total)||0);
+  if(!Number.isInteger(m.level)||m.level<0||m.level>3)m.level=0;
+  if(!Number.isFinite(m.pending)||m.pending<0)m.pending=0;
+  if(m.pending&&!Number.isFinite(m.pendingAt))m.pendingAt=simulationTime+MINUTE;
+  if(!Number.isFinite(m.pendingAt))m.pendingAt=null;
+  if(!Number.isFinite(m.eventOccurredAt))m.eventOccurredAt=null;
+  if(!Number.isFinite(m.firstAlertAt))m.firstAlertAt=null;
+  if(!Number.isFinite(m.hold))m.hold=0;
+  if(m.alert)m.level=3;
+ }
+}
+function setRainLevel(m,target,at){
+ if(target>m.level){m.level=target;m.hold=at+HOLD_MS;m.next=Math.max(at+MINUTE,m.last+intervals[m.level]*MINUTE)}
+}
+function syncMovementRain(){
+ if(!thresholdsValid(false))return;
+ for(const s of stations){
+  const id=stationId(s),m=moveMap[id];if(!m||m.alert)continue;
+  setRainLevel(m,risk(sum(histMap[id]||[],86400000)).level,simulationTime);
+ }
+}
+function applyPendingEvent(m,t){
+ if(m.pending>0&&Number.isFinite(m.pendingAt)&&m.pendingAt<=t){
+  m.truth+=m.pending;m.eventOccurredAt=m.pendingAt;m.pending=0;m.pendingAt=null;
+ }
+}
+// Both the interactive model and the comparison use the same sampling and alert logic.
+function advanceStationMovement(m,start,end,target,nowLevel,{fixed=false,noise=()=>0,onAlert=()=>{}}={}){
+ if(fixed){m.level=0;}else{
+  if(target>=m.level&&target>0)m.hold=start+HOLD_MS;
   let level=target>=m.level?target:(start<m.hold?m.level:target);
   if(m.alert)level=3;
-  if(level!==m.level){m.level=level;m.next=Math.max(start,m.last+intervals[level]*60000);}
-  if(m.pending>0){m.next=Math.min(m.next,start+60000);}
-  while(m.next<=simulationTime){
-   const t=m.next,dt=Math.max(1,(t-m.last)/60000),delta=(.005+Math.random()*.02)*dt/60;
-   m.total+=delta+m.pending;m.speed=(delta+m.pending)*60/dt;m.pending=0;m.last=t;m.count++;
-   m.pts.push({ts:t,v:m.total});m.pts=m.pts.slice(-1440);
-   const abnormal=m.total>=5||m.speed>=2;
-   if(abnormal&&!m.alert){m.alert=true;m.level=3;log('位移異常：'+stationName(s)+'（模擬）');if(id===$('stationSelect').value)beep();}
-   m.next=t+intervals[m.level]*60000;
-  }
-  // New rainfall becomes available at the end of the block.
-  const nowLevel=thresholdsValid(false)?risk(sum(histMap[id]||[],86400000)).level:m.level;
-  if(nowLevel>0&&nowLevel>=m.level)m.hold=simulationTime+21600000;
-  if(nowLevel>m.level){m.level=nowLevel;m.next=Math.max(simulationTime+60000,m.last+intervals[m.level]*60000);}
+  if(level!==m.level){m.level=level;m.next=Math.max(start,m.last+intervals[level]*MINUTE);}
+ }
+ // A displacement event does not change the next scheduled sample.
+ while(m.next<=end){
+  const t=m.next,dt=Math.max(1,(t-m.last)/MINUTE);
+  applyPendingEvent(m,t);
+  const measured=Math.max(0,m.truth+noise(t));
+  m.speed=Math.abs(measured-m.total)*60/dt;
+  m.total=measured;m.last=t;m.count++;
+  m.pts.push({ts:t,v:m.total});m.pts=m.pts.slice(-1440);
+  const abnormal=m.total>=DISPLACEMENT_LIMIT||m.speed>=SPEED_LIMIT;
+  if(abnormal&&!m.alert){m.alert=true;m.firstAlertAt=t;if(!fixed)m.level=3;onAlert(m)}
+  m.next=t+(fixed?60:intervals[m.level])*MINUTE;
+ }
+ // The independent displacement event can occur before the next sample. It is not measured early.
+ applyPendingEvent(m,end);
+ if(!fixed&&!m.alert){
+  if(nowLevel>0&&nowLevel>=m.level)m.hold=end+HOLD_MS;
+  setRainLevel(m,nowLevel,end);
+ }
+}
+function advanceMovement(){
+ const start=simulationTime-STEP_MS;
+ for(const s of stations){
+  const id=stationId(s),m=moveMap[id]||(moveMap[id]=makeMove(start));
+  const rain=(histMap[id]||[]).reduce((a,p)=>a+(p.ts>start-86400000&&p.ts<=start?p.p10:0),0);
+  const valid=thresholdsValid(false);
+  const target=valid?risk(rain).level:m.level;
+  const nowLevel=valid?risk(sum(histMap[id]||[],86400000)).level:m.level;
+  advanceStationMovement(m,start,simulationTime,target,nowLevel,{
+   noise:t=>sampleNoise(id,t,simulationOrigin),
+   onAlert:()=>{log('位移異常：'+stationName(s)+'（模擬）');if(id===$('stationSelect').value)beep()}
+  });
  }
  store(LS_MOVE,moveMap);
 }
-function injectMovement(){if(!timer){alert('請先開始模擬');return}let id=$('stationSelect').value,m=moveMap[id]||(moveMap[id]=makeMove(simulationTime));m.pending+=6;store(LS_MOVE,moveMap);log('已安排下一次虛擬位移異常量測');renderMovement()}
+function injectMovement(){
+ if(!timer){alert('請先開始模擬');return}
+ const id=$('stationSelect').value,m=moveMap[id]||(moveMap[id]=makeMove(simulationTime));
+ if(m.pending||m.alert){alert('已有待發生的異常或警示；可重新開始模擬');return}
+ m.pending=6;m.pendingAt=simulationTime+MINUTE;store(LS_MOVE,moveMap);
+ log('已安排下一模擬分鐘發生 6 mm 位移；依原訂取樣時間偵測');renderMovement();
+}
+const comparisonCases={
+ rain_event:{title:'豪雨期間發生位移異常',rain:true,event:true},
+ dry_event:{title:'無雨但發生位移異常',rain:false,event:true},
+ rain_no_event:{title:'豪雨但沒有位移異常',rain:true,event:false},
+ dry_no_event:{title:'無雨且沒有位移異常',rain:false,event:false}
+};
+const DEMO_EVENT_TIME=(11*60+17.5)*MINUTE;
+function presetLevel(r){return r>=200?3:r>=150?2:r>=80?1:0}
+function comparisonRain(c){
+ let rng=DEMO_SEED;const series=[];
+ for(let t=STEP_MS;t<=24*HOUR;t+=STEP_MS){
+  const r=nextRandom(rng);rng=r.state;
+  const p10=c.rain&&t>4*HOUR&&t<=12*HOUR?Math.round((5+(r.value-.5)*.4)*10)/10:0;
+  series.push({ts:t,p10});
+ }
+ return series;
+}
+function compareExperiment(key){
+ const c=comparisonCases[key]||comparisonCases.rain_event,series=comparisonRain(c);
+ const eventTime=c.event?DEMO_EVENT_TIME:null;
+ const models=[{name:'固定 60 分鐘',fixed:true,m:makeMove(0)},{name:'雨量觸發智慧監測',fixed:false,m:makeMove(0)}];
+ if(c.event)for(const x of models){x.m.pending=6;x.m.pendingAt=eventTime}
+ let rain=0;
+ for(const p of series){
+  const target=presetLevel(rain);rain+=p.p10;const nowLevel=presetLevel(rain);
+  for(const x of models)advanceStationMovement(x.m,p.ts-STEP_MS,p.ts,target,nowLevel,{fixed:x.fixed,noise:t=>sampleNoise('comparison',t,0)});
+ }
+ return {key,title:c.title,eventTime,rainTotal:Number(rain.toFixed(1)),rows:models.map(x=>({mode:x.name,samples:x.m.count,firstAlertAt:x.m.firstAlertAt,delayMinutes:eventTime!==null&&x.m.firstAlertAt!==null?(x.m.firstAlertAt-eventTime)/MINUTE:null,level:x.m.level,alert:x.m.alert}))};
+}
+function compareClock(t){
+ if(t===null)return '未觸發';
+ const sec=Math.round(t/1000),h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;
+ return [h,m,s].map(v=>String(v).padStart(2,'0')).join(':');
+}
+let compareResult=null;
+function renderComparison(){
+ compareResult=compareExperiment($('compareScenario').value);
+ const {rows,rainTotal,eventTime,title}=compareResult;
+ $('compareConditions').textContent='情境：'+title+'｜24 小時累積模擬雨量 '+fmt(rainTotal)+' mm｜位移事件 '+(eventTime===null?'無':compareClock(eventTime)+'（+6 mm）');
+ $('comparisonBody').innerHTML=rows.map(r=>'<tr><td>'+esc(r.mode)+'</td><td class="right">'+r.samples+'</td><td class="right">'+compareClock(r.firstAlertAt)+'</td><td class="right">'+(r.delayMinutes===null?'—':fmt(r.delayMinutes,1)+' 分鐘')+'</td></tr>').join('');
+ let summary='固定 60 分鐘監測共 '+rows[0].samples+' 次；智慧監測共 '+rows[1].samples+' 次。';
+ if(eventTime!==null&&rows.every(r=>r.delayMinutes!==null)){
+  const gain=rows[0].delayMinutes-rows[1].delayMinutes;
+  summary+=gain>0?' 同一異常事件在智慧監測下提早 '+fmt(gain,1)+' 分鐘被偵測。':' 此情境下兩模式偵測時間相同；智慧監測不保證在無雨時提早發現異常。';
+ }else if(eventTime===null)summary+=' 本情境未設定位移事件；雨量高時增加取樣，但不等於出現位移警示。';
+ $('comparisonSummary').textContent=summary;
+ return compareResult;
+}
+function downloadComparisonCSV(){
+ const r=compareResult||renderComparison();
+ const cells=[['情境','24小時雨量(mm)','位移事件發生時間','監測模式','量測次數','首次警示時間','偵測延遲(分鐘)'],...r.rows.map(x=>[r.title,r.rainTotal,r.eventTime===null?'無':compareClock(r.eventTime),x.mode,x.samples,compareClock(x.firstAlertAt),x.delayMinutes??''])];
+ const csv='\uFEFF'+cells.map(row=>row.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');
+ const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='順向坡監測模式比較_'+r.key+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
 function renderMovement(){
  const id=$('stationSelect').value,m=moveMap[id],b=$('moveAlert'),c=$('moveChart'),ctx=c.getContext('2d');ctx.clearRect(0,0,c.width,c.height);
  $('moveMode').textContent=m?['平時 60 分鐘','加強 10 分鐘','加強 5 分鐘','密集 1 分鐘'][m.level]:'—';
  $('moveTotal').textContent=m&&m.count?fmt(m.total,3):'—';$('moveSpeed').textContent=m&&m.count?fmt(m.speed,3):'—';
  $('moveCount').textContent=m&&m.count?m.count+' 次 / '+elapsed(m.last):'尚未量測';
  b.dataset.level=m?.alert?3:0;b.textContent=m?.alert?'🔴 位移異常（模擬）｜不論雨量均保持密集監測，請確認資料；重新開始可解除。':'';
- $('moveReason').textContent=m?.pending?'已安排異常測試，下一模擬區間內取樣。':m?.alert?'位移異常優先於雨量分級。':m&&m.level>0?'雨量觸發加強監測；降級後保留至少 6 模擬小時。':'平時低頻監測，尚未達加強監測條件。';
+ $('moveReason').textContent=m?.pending?'模擬位移事件預定於 '+elapsed(m.pendingAt)+' 發生；仍依原訂量測時間偵測。':m?.alert?'位移異常優先於雨量分級。'+(m.eventOccurredAt!==null&&m.firstAlertAt!==null?' 模擬偵測延遲 '+fmt((m.firstAlertAt-m.eventOccurredAt)/MINUTE,1)+' 分鐘。':''):m?.eventOccurredAt!==null&&m?.eventOccurredAt!==undefined?'模擬事件已發生，正在等待原訂量測。':m&&m.level>0?'雨量觸發加強監測；降級後保留至少 6 模擬小時。':'平時低頻監測，尚未達加強監測條件。';
  const pts=m?.pts||[],W=c.width,H=c.height,L=65,B=H-30,T=18,R=W-25;
  if(pts.length<2){ctx.fillStyle='#a9b7d3';ctx.font='16px sans-serif';ctx.fillText('等待位移取樣資料',20,40);return}
  const max=Math.max(5,...pts.map(p=>p.v)),first=pts[0].ts,end=pts.at(-1).ts,X=t=>L+(t-first)/Math.max(1,end-first)*(R-L),Y=v=>B-v/max*(B-T);
